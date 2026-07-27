@@ -1,19 +1,42 @@
-# :earth_americas: GDP dashboard template
+# 🌎 GDP Dashboard
 
-A simple Streamlit app showing the GDP of different countries in the world.
+An interactive Streamlit web application for visualizing and comparing Gross Domestic Product (GDP) data of countries across the globe.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/dhanya-jm024/gdp-dashboard/main/streamlit_app.py)
 
-### How to run it on your own machine
+🚀 **Live App**: [https://share.streamlit.io/dhanya-jm024/gdp-dashboard/main/streamlit_app.py](https://share.streamlit.io/dhanya-jm024/gdp-dashboard/main/streamlit_app.py)
 
-1. Install the requirements
+---
 
+## 📊 Features
+
+- **Interactive Time Range Slider**: Filter GDP metrics across historical years (1960 – 2022).
+- **Multi-Country Selection**: Compare GDP trends side-by-side across multiple countries.
+- **Dynamic Line Charts**: Clear line chart visualizations tracking GDP growth.
+- **Metric Cards**: Quick view of GDP numbers (in billions) and growth rates (`x` multiplier) relative to the start year.
+
+---
+
+## 🛠️ How to run it locally
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/Dhanya-jm024/gdp-dashboard.git
+   cd gdp-dashboard
    ```
-   $ pip install -r requirements.txt
+
+2. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
    ```
 
-2. Run the app
+3. **Run the Streamlit app**:
+   ```bash
+   streamlit run streamlit_app.py
+   ```
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+---
+
+## 📁 Data Source
+Data provided by [World Bank Open Data](https://data.worldbank.org/).
+
